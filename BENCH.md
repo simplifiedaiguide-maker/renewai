@@ -43,6 +43,16 @@ When revenue unlocks hardware, the pick is already made, from sold-listing resea
 
 Nothing has been purchased. The order is the doctrine: the stack serves revenue, revenue buys the GPU, the GPU unlocks the crew.
 
+## The design head-to-head — December 8, 2026
+
+**Question:** our prospect demo pages are built from a house template, code-first. A design method making the rounds — decide the page as *pictures first* (a rendered mock of the hero and layout), work from a real brand design-system file (a public collection of DESIGN.md files), build one layer at a time — claims visibly better pages. Does it beat the template?
+
+**Method:** one live prospect demo as the control, untouched. The challenger: same business, same facts, same words — rebuilt pictures-first with one design-system file as the layout/type/spacing reference, then run through the design detector we use as a pre-ship check, and render-verified on desktop and mobile.
+
+**Result:** the challenger is cleaner and faster to scan, and the demo moment moved into the hero where it belongs. The detector flagged 1 advisory on the challenger against 10 findings on the template family in an earlier check. Cost: about 10–15 extra minutes up front (fetch the reference, build the mock), repaid by a single-pass build with no layout rework. The honest weakness: the borrowed brand's accent color fought the trade character of the page at hero scale.
+
+**Ruling: adopt partially.** Pictures-first and a design-system reference are now the house habit for layout, type, and spacing. The palette and character stay ours — a borrowed brand's accent doesn't come along wholesale. Method adopted; no new tool took a seat.
+
 ---
 
 *Bench notes are dated and never quietly edited. When a result changes, the new entry says what it replaced.*
